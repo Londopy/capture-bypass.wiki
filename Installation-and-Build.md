@@ -1,15 +1,34 @@
 # Installation & Build
- 
-## Option A — Download a pre-built release (recommended)
 
-Go to the [Releases page](https://github.com/Londopy/capture-bypass/releases/latest) and download one of the two bundles:
+## Option A — Download and run the installer (easiest)
+
+Go to the [Releases page](https://github.com/Londopy/capture-bypass/releases/latest) and download:
+
+```
+capture-bypass-setup-X.Y.Z-x64.exe
+```
+
+Run it and follow the prompts. You can choose:
+
+- **Install directory** (defaults to `C:\Program Files\capture-bypass`)
+- **Desktop shortcut** — checked by default
+- **Start Menu shortcut** — checked by default
+- **Launch at Windows startup** — unchecked by default; adds the app to `HKCU\...\Run` so it starts with Windows. Because the app requires Administrator rights, Windows will show a UAC elevation prompt at each login.
+
+At the end, click **"Launch capture-bypass"** to start it immediately.
+
+---
+
+## Option B — Download the portable zip
+
+If you prefer no installer, download the zip instead:
 
 | Bundle | Contents | Who it's for |
 |---|---|---|
-| `capture-bypass-gui-vX.Y.Z-x64.zip` | `capture_bypass_gui.exe`, `stress_tester.exe`, `payload_dll.dll`, `payload_dll_persistent.dll` | Anyone — no Python or Rust required |
+| `capture-bypass-gui-vX.Y.Z-x64.zip` | `capture_bypass_gui.exe`, `stress_tester.exe`, `payload_dll.dll`, `payload_dll_persistent.dll`, `x86\*.dll` | Anyone — no Python or Rust required |
 | `capture-bypass-python-vX.Y.Z.zip` | `app.py` + all binaries pre-arranged | Python users who prefer the Python frontend |
 
-Unzip, right-click `capture_bypass_gui.exe` → **Run as administrator**.
+Unzip anywhere, right-click `capture_bypass_gui.exe` → **Run as administrator**.
 
 > **Antivirus note:** Windows Defender or other AV software may flag the payload DLLs due to the DLL injection technique. This is a false positive — the DLL only calls `SetWindowDisplayAffinity`. See [DISCLAIMER.md](https://github.com/Londopy/capture-bypass/blob/main/DISCLAIMER.md).
 
