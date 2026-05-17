@@ -45,7 +45,7 @@ capture-bypass does this via classic **LoadLibrary DLL injection**:
 
 ---
 
-## Legal notice
+## Legal notice 
 
 Only use this tool on windows and processes **you own or have explicit permission to capture**.  
 See [DISCLAIMER.md](https://github.com/Londopy/capture-bypass/blob/main/DISCLAIMER.md) in the repository.
