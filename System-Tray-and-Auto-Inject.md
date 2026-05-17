@@ -4,7 +4,7 @@
 
 Clicking the window's **✕ close button** hides the app to the system tray instead of quitting. The capture-bypass icon remains in the notification area (bottom-right corner of the taskbar).
 
-This lets the app keep running in the background — useful for streamers who want auto-inject active while playing a full-screen game or watching video.
+This lets the app keep running in the background — useful for streamers who want auto-inject active while playing a full-screen game or watching video. 
 
 ### Tray icon menu
 
