@@ -1,5 +1,5 @@
 # Browser Injection
-
+ 
 ## Why browsers need special handling
 
 Chrome, Edge, Firefox, Brave, Opera, Vivaldi, and Thorium use a **multi-process architecture**. Each tab, extension, and renderer runs in its own child process for security isolation (sandboxing).
