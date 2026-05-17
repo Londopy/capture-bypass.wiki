@@ -1,5 +1,5 @@
 # Installation & Build
-
+ 
 ## Option A — Download and run the installer (easiest)
 
 Go to the [Releases page](https://github.com/Londopy/capture-bypass/releases/latest) and download:
