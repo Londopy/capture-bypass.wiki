@@ -2,7 +2,7 @@
 
 ## Starting the app
 
-Right-click `capture_bypass_gui.exe` → **Run as administrator**. Administrator privileges are required for `OpenProcess` to open handles to other processes.
+Right-click `capture_bypass_gui.exe` → **Run as administrator**. Administrator privileges are required for `OpenProcess` to open handles to other processes. 
 
 The app requests UAC elevation automatically via its embedded manifest — you will see a UAC prompt on launch.
 
