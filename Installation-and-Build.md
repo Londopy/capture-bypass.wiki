@@ -1,5 +1,5 @@
 # Installation & Build
-
+ 
 ## Option A — Download a pre-built release (recommended)
 
 Go to the [Releases page](https://github.com/Londopy/capture-bypass/releases/latest) and download one of the two bundles:
