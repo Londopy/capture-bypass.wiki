@@ -1,5 +1,5 @@
 # Usage Guide
-
+ 
 ## Starting the app
 
 Right-click `capture_bypass_gui.exe` → **Run as administrator**. Administrator privileges are required for `OpenProcess` to open handles to other processes.
