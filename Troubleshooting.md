@@ -1,5 +1,5 @@
 # Troubleshooting
-
+ 
 ---
 
 ## "DLL not found" error in the status bar
