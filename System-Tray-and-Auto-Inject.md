@@ -1,5 +1,5 @@
 # System Tray & Auto-inject
-
+ 
 ## System tray
 
 Clicking the window's **✕ close button** hides the app to the system tray instead of quitting. The capture-bypass icon remains in the notification area (bottom-right corner of the taskbar).
