@@ -21,17 +21,15 @@
 ## Quick start
 
 ```powershell
-# 1. Download the latest release zip and unzip it
-#    capture-bypass-gui-vX.Y.Z-x64.zip  →  capture_bypass_gui.exe + DLLs
+# 1. Download capture-bypass-setup-X.Y.Z-x64.exe from the Releases page
+#    and run the installer — no Rust or build tools required.
 
-# 2. Run as Administrator
-capture_bypass_gui.exe
+# 2. Launch from the desktop shortcut or Start Menu (runs as Administrator automatically).
 ```
 
 The app lists every visible window. Click **Strip Protection** on any protected row, or **⚡ Strip All Protected** to clear everything at once.
 
 ---
-
 ## How it works
 
 Windows exposes [`SetWindowDisplayAffinity`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setwindowdisplayaffinity), which lets a process protect its own windows from capture. Because the API only works on a process's *own* windows, bypassing it requires running code **inside** the target process.
