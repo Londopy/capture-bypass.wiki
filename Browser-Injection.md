@@ -4,7 +4,7 @@
 
 Chrome, Edge, Firefox, Brave, Opera, Vivaldi, and Thorium use a **multi-process architecture**. Each tab, extension, and renderer runs in its own child process for security isolation (sandboxing).
 
-DRM-protected video (Netflix, Disney+, Prime Video, etc.) is decoded and rendered inside a **renderer child process** — not the main browser process. That child process is the one that calls `SetWindowDisplayAffinity` to protect the video window. Injecting only into the main browser PID will not strip the video window, because the main process does not own it.
+DRM-protected video (Netflix, Disney+, Crunchyroll, Prime Video, etc.) is decoded and rendered inside a **renderer child process** — not the main browser process. That child process is the one that calls `SetWindowDisplayAffinity` to protect the video window. Injecting only into the main browser PID will not strip the video window, because the main process does not own it.
 
 ---
 
