@@ -8,12 +8,12 @@
 
 | Page | What's covered |
 |---|---|
-| [Installation & Build](Installation-and-Build) | Requirements, release downloads, building from source (x64 + x86) |
+| [Installation & Build](Installation-and-Build) | Requirements, release downloads, building from source (x64 + x86 + ARM64) |
 | [Usage Guide](Usage-Guide) | UI walkthrough — window list, filter, all toolbar buttons |
 | [Injection Modes](Injection-Modes) | One-shot vs Persistent — when to use each |
 | [Browser Injection](Browser-Injection) | Why browsers need multi-process injection and how it works |
 | [System Tray & Auto-inject](System-Tray-and-Auto-Inject) | Close-to-tray, auto-inject background thread |
-| [Testing](Testing) | Rust stress_tester, Python test_protection.py, fight mode |
+| [Testing](Testing) | stress_tester — fight mode, Scenario A (process scan), Scenario B (module ejection) |
 | [Troubleshooting](Troubleshooting) | DLLs not found, AV flags, injection fails, OBS still black |
 
 ---
@@ -21,15 +21,19 @@
 ## Quick start
 
 ```powershell
-# 1. Download capture-bypass-setup-X.Y.Z-x64.exe from the Releases page
-#    and run the installer — no Rust or build tools required.
-
-# 2. Launch from the desktop shortcut or Start Menu (runs as Administrator automatically).
+# 1. Download from the Releases page:
+#    - capture-bypass-setup-X.Y.Z-x64.exe  (installer, x64)
+#    - capture-bypass-X.Y.Z-portable-x64.zip  (portable, x64)
+#    - capture-bypass-X.Y.Z-portable-arm64.zip  (portable, ARM64 — Snapdragon X / Surface)
+#
+# 2. Run the installer or extract the zip.
+#    Launch from the desktop shortcut or Start Menu (runs as Administrator automatically).
 ```
 
 The app lists every visible window. Click **Strip Protection** on any protected row, or **⚡ Strip All Protected** to clear everything at once.
 
 ---
+
 ## How it works
 
 Windows exposes [`SetWindowDisplayAffinity`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setwindowdisplayaffinity), which lets a process protect its own windows from capture. Because the API only works on a process's *own* windows, bypassing it requires running code **inside** the target process.
@@ -43,7 +47,7 @@ capture-bypass does this via classic **LoadLibrary DLL injection**:
 
 ---
 
-## Legal notice 
+## Legal notice
 
 Only use this tool on windows and processes **you own or have explicit permission to capture**.  
 See [DISCLAIMER.md](https://github.com/Londopy/capture-bypass/blob/main/DISCLAIMER.md) in the repository.
