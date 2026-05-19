@@ -1,5 +1,5 @@
 # Injection Modes
- 
+
 capture-bypass ships two payload DLLs with different lifetimes. You switch between them with the **Mode** toggle in the toolbar.
 
 ---
