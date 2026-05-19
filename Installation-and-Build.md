@@ -63,6 +63,13 @@ cargo build --release --target i686-pc-windows-msvc `
 
 The x86 binaries land in `target\i686-pc-windows-msvc\release\`. Place them in an `x86\` subfolder next to the GUI exe and the app picks them up automatically — no configuration required.
 
+### ARM64 (native build for Snapdragon X / Surface)
+
+```powershell
+rustup target add aarch64-pc-windows-msvc
+cargo build --release --target aarch64-pc-windows-msvc -p payload_dll -p payload_dll_persistent -p cli -p gui -p stress_tester
+```
+
 ---
 
 ## File layout after a full build
